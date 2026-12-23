@@ -14,6 +14,17 @@ After a few detours and explorations, I've found my true path: software developm
 - 🌀 A brain wired for structure and design
 - 🤝 A drive to build software that's as intuitive as it is delightful
 
+## 📱 My apps
+
+| App | What it does |
+|---|---|
+| [Redact](https://redact.vortex-labs.de/) | Blurs faces and license plates in videos and photos, on the device |
+| [Kilolift](https://kilolift.app/en/) | Workout tracker and gym log for iPhone and Android |
+| [Shutterloop](https://shutterloop.vortex-labs.de/en/) | Intervalometer and Bluetooth remote for cameras |
+| [Shadr](https://shadr.vortex-labs.de/) | Music-reactive shader effects for photos and videos |
+| [LimitTracker](https://limittracker.vortex-labs.de/) | AI usage limits at a glance |
+| [Stellar Horizon](https://stellar-horizon-website.vercel.app/) | Space news, NASA images and live ISS tracking |
+
 ### 🌍 Bonus Level
 Native in German, fluent in English, and fluent in Turkish.
 
@@ -21,10 +32,10 @@ Native in German, fluent in English, and fluent in Turkish.
 
 *Let's build the future*
 
-[tyfn.online](https://tyfn.online) | 📬 tyfn.ilkr@gmail.com
+[tyfn.online](https://www.tyfn.online/) | [Vortex Labs](https://vortex-labs.de/) | 📬 tyfn.ilkr@gmail.com
 
 ## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://www.behance.net/tyfnnn) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/tyfn_code.and.design/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tyfnnn/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tyfn.ilkr@gmail.com) 
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://www.behance.net/tyfnnn) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/tyfn.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tyfnnn/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tyfn.ilkr@gmail.com) 
 
 # 💻 Tech Stack:
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=plastic&logo=swift&logoColor=white)
